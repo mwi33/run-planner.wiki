@@ -1,8 +1,6 @@
-# Run‑Planner — Contributor Guide
-
 Welcome. This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker Compose, and GitHub.
 
-## Steps:
+You’ll learn:
 
 [[How We Ship]] — visual overview of the workflow
 
@@ -16,16 +14,18 @@ Welcome. This wiki gives a crisp, repeatable workflow for contributing using WSL
 
 [[Review & Merge]] — reviewer & author playbooks
 
-[[WSL Do’s & Don'ts]] — speed & reliability
+[[WSL Do’s & Don’ts]] — speed & reliability
 
 [[Daily Checklist]] — minimal steps that keep things tidy
 
 [[Appendix: Useful Commands]] and [[Glossary]]
 
-## Branch/CI model (tl;dr):
+Standards & Governance: [[PR Template — Feature]] • [[PR Template — Bugfix]] • [[CODEOWNERS]] • [[Branch Protection]]
 
-`main` is protected and always deployable.
+Branch/CI model (tl;dr):
 
-Work happens on short‑lived branches: `feat/…`, `fix/…`, `chore/…`.
+main is protected and always deployable.
 
-PRs are draft until CI passes. Squash‑merge into `main`.
+Work happens on short‑lived branches: feat/…, fix/…, chore/….
+
+PRs are draft until CI passes. Squash‑merge into main.
