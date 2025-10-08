@@ -16,7 +16,7 @@ Welcome. This wiki gives a crisp, repeatable workflow for contributing using WSL
 
 [[Review & Merge]] — reviewer & author playbooks
 
-[[WSL Do’s & Dont's]] — speed & reliability
+[[WSL Do’s & Don'ts]] — speed & reliability
 
 [[Daily Checklist]] — minimal steps that keep things tidy
 
