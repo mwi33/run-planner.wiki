@@ -1,4 +1,3 @@
-# Daily Checklist
 *  `git switch main && git pull --ff-only`
 *  `docker compose up -d` → `docker compose run --rm app pytest -q`
 *  Code → small commits → `pre-commit run --all-files`
