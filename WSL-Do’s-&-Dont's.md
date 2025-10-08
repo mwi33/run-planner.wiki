@@ -1,4 +1,4 @@
-Do
+Do!
 
 * Keep sources in Linux FS (e.g., ~/code/run-planner).
 * Use docker compose (modern plugin), not legacy docker-compose binary.
