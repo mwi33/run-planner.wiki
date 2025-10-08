@@ -4,6 +4,8 @@ Welcome. This wiki gives a crisp, repeatable workflow for contributing using WSL
 
 ## Steps:
 
+[[How We Ship]] — visual overview of the workflow
+
 [[Onboarding (WSL)]] — first‑time setup
 
 [[Local Testing (WSL Box)]] — run, test, and migrate locally
