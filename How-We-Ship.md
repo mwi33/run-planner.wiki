@@ -1,3 +1,4 @@
+# Run Planner Development Workflow
 ```mermaid
 %%{init: {'theme': 'dark', 'flowchart': {'curve': 'linear'}}}%%
 flowchart TD
@@ -17,4 +18,21 @@ K -- changes requested --> C
 K -- approve --> L[Squash & Merge to main]
 L --> M[Deploy / Tag Release]
 M --> N[Start Next Feature]
+```
+# Pull Request Lifecycle
+```mermaid
+%%{init: {'theme': 'dark'}}%%
+sequenceDiagram
+participant Dev as Developer
+participant CI as CI
+participant Rev as Reviewer
+participant Main as main
+
+Dev->>Dev: Branch: feat/<slug>
+Dev->>CI: Push → CI runs
+CI-->>Dev: Status ✔/✖
+Dev->>Rev: Open Draft PR
+Rev-->>Dev: Review comments / Approval
+Dev->>Main: Squash & merge
+Main-->>Dev: Tag / Deploy
 ```
