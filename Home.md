@@ -1,6 +1,7 @@
-Welcome. This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker Compose, and GitHub.
+# Run Planner - Application Development
+This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker Compose, and GitHub.
 
-You’ll learn:
+## Workflows:
 
 [[How We Ship]] — visual overview of the workflow
 
