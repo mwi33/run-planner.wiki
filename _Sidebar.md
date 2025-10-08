@@ -1,14 +1,14 @@
-Run‑Planner
-
 Start here
 
 [[Home]]
+
+[[How We Ship]]
 
 Setup
 
 [[Onboarding (WSL)]]
 
-[[WSL Do’s & Dont's]]
+[[WSL Do’s & Don’ts]]
 
 Development
 
@@ -27,3 +27,21 @@ Operations
 [[Appendix: Useful Commands]]
 
 [[Glossary]]
+
+Standards & Governance
+
+[[PR Template — Feature]]
+
+[[PR Template — Bugfix]]
+
+[[Issue Template — Feature Request]]
+
+[[Issue Template — Bug Report]]
+
+[[Issue Templates — config.yml]]
+
+[[CODEOWNERS]]
+
+[[Branch Protection]]
+
+[[Review Rota & Auto‑Assign]]
