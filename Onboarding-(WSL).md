@@ -7,7 +7,7 @@ Docker Desktop with WSL integration (for Ubuntu)
 
 VS Code + extensions: Remote‑WSL, Dev Containers, Python, Docker, GitHub PRs & Issues
 
-GitHub access (collaborator or fork); GitHub CLI (gh) optional
+GitHub access (collaborator or fork); GitHub CLI (`gh`) optional
 
 ## One‑time WSL setup
 ~~~bash
@@ -43,7 +43,7 @@ docker compose up -d
 docker compose run --rm app alembic upgrade head
 ~~~
 ## Editor
-From repo in WSL: code . (Remote‑WSL). Use Black + isort; consider pre‑commit below.
+From repo in WSL: `code .` (Remote‑WSL). Use Black + isort; consider pre‑commit below.
 
 ## Pre‑commit hooks (optional but encouraged)
 ~~~bash
