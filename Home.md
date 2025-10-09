@@ -2,8 +2,10 @@
 This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker Compose, and GitHub.
 
 ## Workflows:
+Product
 Development
-
+Visuals
+Useful Resources
 [[How We Ship]] — visual overview of the workflow
 
 [[Onboarding (WSL)]] — first‑time setup
