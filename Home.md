@@ -3,9 +3,16 @@ This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker
 
 ## Workflows:
 Product
+- [Product Description](Product-Description)
+- [Themes & User Stories](Themes-and-User-Stories)
+- [Feature Registry](Feature-Registry)
+
 Development
+
 Visuals
+
 Useful Resources
+
 [[How We Ship]] — visual overview of the workflow
 
 [[Onboarding (WSL)]] — first‑time setup
