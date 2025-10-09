@@ -1,5 +1,7 @@
 # 📘 Feature Registry
 
+## This content is draft with placeholder information.  No features have been started
+
 A live index mapping product themes to implementation status.  
 Each row links to the GitHub Issue and Pull Request where work occurs.
 
