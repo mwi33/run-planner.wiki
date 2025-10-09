@@ -25,8 +25,12 @@ Standards & Governance:
 
 - [[PR Template — Feature]]
 - [[PR Template — Bugfix]]
+- [[Issue Template — Feature Request]]
+- [[Issue Template — Bug Report]]
+- [[Issue Templates — config.yml]]
 - [[CODEOWNERS]]
 - [[Branch Protection]]
+- [[Review Rota & Auto‑Assign]]
 
 ## Branch/CI model (tl;dr):
 
