@@ -16,44 +16,18 @@
 
 - [How We Ship](How-We-Ship)
 
-Setup
+**Useful Resources**
 
-[[Onboarding (WSL)]]
+- [[Daily Checklist]]
+- [[Appendix: Useful Commands]]
+- [[Glossary]]
 
-[[WSL Do’s & Don’ts]]
-
-Development
-
-[[Branching & Naming]]
-
-[[Feature Workflow]]
-
-[[Local Testing (WSL Box)]]
-
-Operations
-
-[[Review & Merge]]
-
-[[Daily Checklist]]
-
-[[Appendix: Useful Commands]]
-
-[[Glossary]]
-
-Standards & Governance
-
-[[PR Template — Feature]]
-
-[[PR Template — Bugfix]]
-
-[[Issue Template — Feature Request]]
-
-[[Issue Template — Bug Report]]
-
-[[Issue Templates — config.yml]]
-
-[[CODEOWNERS]]
-
-[[Branch Protection]]
-
-[[Review Rota & Auto‑Assign]]
+**Standards & Governance**
+- [[PR Template — Feature]]
+- [[PR Template — Bugfix]]
+- [[Issue Template — Feature Request]]
+- [[Issue Template — Bug Report]]
+- [[Issue Templates — config.yml]]
+- [[CODEOWNERS]]
+- [[Branch Protection]]
+- [[Review Rota & Auto‑Assign]]
