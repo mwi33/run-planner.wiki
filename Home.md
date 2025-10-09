@@ -2,6 +2,7 @@
 This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker Compose, and GitHub.
 
 ## Workflows:
+Development
 
 [[How We Ship]] — visual overview of the workflow
 
@@ -21,7 +22,9 @@ This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker
 
 [[Appendix: Useful Commands]] and [[Glossary]]
 
-Standards & Governance: [[PR Template — Feature]] • [[PR Template — Bugfix]] • [[CODEOWNERS]] • [[Branch Protection]]
+Standards & Governance: 
+
+[[PR Template — Feature]] • [[PR Template — Bugfix]] • [[CODEOWNERS]] • [[Branch Protection]]
 
 ## Branch/CI model (tl;dr):
 
