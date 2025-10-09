@@ -21,27 +21,12 @@ Useful Resources
 - [[Appendix: Useful Commands]]
 - [[Glossary]]
 
-[[How We Ship]] — visual overview of the workflow
-
-[[Onboarding (WSL)]] — first‑time setup
-
-[[Local Testing (WSL Box)]] — run, test, and migrate locally
-
-[[Branching & Naming]] — house style
-
-[[Feature Workflow]] — create branch → push → PR → merge
-
-[[Review & Merge]] — reviewer & author playbooks
-
-[[WSL Do’s & Don’ts]] — speed & reliability
-
-[[Daily Checklist]] — minimal steps that keep things tidy
-
-[[Appendix: Useful Commands]] and [[Glossary]]
-
 Standards & Governance: 
 
-[[PR Template — Feature]] • [[PR Template — Bugfix]] • [[CODEOWNERS]] • [[Branch Protection]]
+- [[PR Template — Feature]]
+- [[PR Template — Bugfix]]
+- [[CODEOWNERS]]
+- [[Branch Protection]]
 
 ## Branch/CI model (tl;dr):
 
