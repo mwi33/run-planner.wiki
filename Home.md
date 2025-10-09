@@ -16,6 +16,9 @@ Development
 Visuals
 
 Useful Resources
+- [[Daily Checklist]]
+- [[Appendix: Useful Commands]]
+- [[Glossary]]
 
 [[How We Ship]] — visual overview of the workflow
 
