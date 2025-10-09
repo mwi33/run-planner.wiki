@@ -14,6 +14,7 @@ Development
 - [CI/CD Pipeline](CI-CD)
 
 Visuals
+- [How We Ship](How-We-Ship)
 
 Useful Resources
 - [[Daily Checklist]]
