@@ -14,6 +14,7 @@ Each theme represents a major functional area of Run Planner and links directly 
 - As a user, I want to duplicate a prior plan to build new baselines.
 
 **Feature Candidates**
+- Create a Run Plan based on my objectives for the particular session
 - Run-creation wizard with templates  
 - Objective tagging and filtering  
 - Plan cloning/versioning  
