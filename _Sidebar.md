@@ -14,10 +14,7 @@
 
 **Visuals**
 
-- [How We Ship Diagram](How-We-Ship)
-
-
-[[How We Ship]]
+- [How We Ship](How-We-Ship)
 
 Setup
 
