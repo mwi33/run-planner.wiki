@@ -1,3 +1,5 @@
+[[Home]]
+
 **Product**
 - [Product Description](Product-Description)
 - [Themes & User Stories](Themes-and-User-Stories)
@@ -14,7 +16,6 @@
 
 - [How We Ship Diagram](How-We-Ship)
 
-[[Home]]
 
 [[How We Ship]]
 
