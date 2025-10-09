@@ -23,10 +23,8 @@ This wiki gives a crisp, repeatable workflow for contributing using WSL2, Docker
 
 Standards & Governance: [[PR Template — Feature]] • [[PR Template — Bugfix]] • [[CODEOWNERS]] • [[Branch Protection]]
 
-Branch/CI model (tl;dr):
+## Branch/CI model (tl;dr):
 
-main is protected and always deployable.
-
-Work happens on short‑lived branches: feat/…, fix/…, chore/….
-
-PRs are draft until CI passes. Squash‑merge into main.
+* `main` is protected and always deployable.
+* Work happens on short‑lived branches: `feat/…`, `fix/…`, `chore/…`.
+* PRs are draft until CI passes. Squash‑merge into main.
